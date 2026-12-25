@@ -41,7 +41,7 @@ jobs:
           images: ghcr.io/abdulnafih2002/wisecow
           tags: |
             type=raw,value=latest
-            type=sha,prefix=
+            type=sha,format=long,prefix=
 
       - name: Build and push image
         uses: docker/build-push-action@v6
