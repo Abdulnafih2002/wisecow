@@ -1,0 +1,12 @@
+[2026-12-25 13:00:48] ========== SYSTEM HEALTH REPORT ==========
+[2026-12-25 13:00:48] Hostname: napsi
+[2026-12-25 13:00:48] CPU Usage: 3.75%
+[2026-12-25 13:00:48] Memory Usage: 19.90%
+[2026-12-25 13:00:48] Disk Usage: 1%
+[2026-12-25 13:00:48] Running Processes: 38
+[2026-12-25 13:00:48] OK: CPU is within threshold
+[2026-12-25 13:00:48] OK: Memory is within threshold
+[2026-12-25 13:00:48] OK: Disk is within threshold
+[2026-12-25 13:00:48] OK: Process count is within threshold
+[2026-12-25 13:00:48] FINAL STATUS: HEALTHY - All metrics are within thresholds.
+[2026-12-25 13:00:49] ==========================================
